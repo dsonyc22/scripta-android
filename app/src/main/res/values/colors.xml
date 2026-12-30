@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Editorial Paper Palette -->
+    <color name="bg_app">#F5F2EB</color>
+    <color name="bg_surface">#FFFDF9</color>
+    <color name="bg_surface_alt">#EDE8DD</color>
+    <color name="bg_toolbar">#FFFFFF</color>
+    <color name="bg_paper">#FFFDF7</color>
+    <color name="paper_line">#DFD9CC</color>
+    <color name="paper_margin">#E8B8AE</color>
+
+    <!-- Primary & Accent -->
+    <color name="primary">#2E4C6D</color>
+    <color name="primary_dark">#1F354D</color>
+    <color name="primary_soft">#E3ECF5</color>
+    <color name="accent">#C45D3E</color>
+    <color name="accent_soft">#FAEAE5</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1F1E1C</color>
+    <color name="text_secondary">#625E57</color>
+    <color name="text_hint">#9A948A</color>
+    <color name="divider">#E2DDD2</color>
+
+    <!-- Format Badges -->
+    <color name="badge_pdf">#C6433A</color>
+    <color name="badge_epub">#2E7D5B</color>
+    <color name="badge_md">#3D5A80</color>
+    <color name="badge_txt">#6B705C</color>
+    <color name="badge_docx">#2B579A</color>
+    <color name="badge_cbz">#9C4D8B</color>
+
+    <!-- Highlight Colors -->
+    <color name="hl_yellow">#FFF176</color>
+    <color name="hl_green">#A5D6A7</color>
+    <color name="hl_pink">#F48FB1</color>
+    <color name="hl_blue">#90CAF9</color>
+</resources>

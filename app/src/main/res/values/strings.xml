@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scripta</string>
+    <string name="app_subtitle">Lectura y Notas con Lápiz</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_notes">Notas</string>
+    <string name="tab_settings">Lápiz y Ajustes</string>
+    <string name="import_book">Importar libro</string>
+    <string name="new_note">Nueva nota</string>
+    <string name="search_hint">Buscar libros o notas…</string>
+    <string name="empty_library">Tu biblioteca está vacía.\nToca "+ Importar" para agregar PDF, EPUB, DOCX, TXT, MD o CBZ.</string>
+    <string name="empty_notes">Aún no tienes notas.\nToca "+ Nueva nota" para escribir con lápiz o teclado.</string>
+    <string name="mode_stylus_text">Lápiz → Texto</string>
+    <string name="mode_system_stylus">Lápiz Sistema</string>
+    <string name="mode_free_draw">Dibujo libre</string>
+    <string name="mode_keyboard">Teclado</string>
+    <string name="export_md">Exportar Markdown (.md)</string>
+    <string name="export_pdf">Exportar PDF (.pdf)</string>
+</resources>

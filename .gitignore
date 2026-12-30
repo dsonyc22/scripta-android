@@ -1,0 +1,10 @@
+build/
+app/build/
+.gradle/
+apk-host/
+*.jks
+*.apk
+.firebaserc
+local.properties
+.idea/
+*.iml

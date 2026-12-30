@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.scripta.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.scripta.app"
+        minSdk 24
+        targetSdk 35
+        versionCode 6
+        versionName "2.0.0"
+    }
+
+    signingConfigs {
+        release {
+            def ksFile = file("scripta-signing.jks")
+            if (ksFile.exists()) {
+                storeFile ksFile
+                storePassword "android"
+                keyAlias "scripta"
+                keyPassword "android"
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (file("scripta-signing.jks").exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'com.google.mlkit:digital-ink-recognition:19.0.0'
+}
